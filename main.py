@@ -32,15 +32,15 @@ Z_ENTRY = -1.3           # oversold threshold
 Z_EXIT = 0.6             # reverted threshold
 STOP_LOSS = 0.03         # hard stop from the average cost
 TRAILING_STOP = 0.03     # trailing stop from the position's peak close
-MAX_HOLD = 12            # hours before a time exit
-TOP_N = 3                # concurrent positions
+MAX_HOLD = 14            # hours before a time exit
+TOP_N = 2                # concurrent positions
 WEIGHT = 0.24            # per-position weight (the harness allows 25%)
 BREADTH_MIN = 0.15       # below this share of names above trend, hold cash
 TREND_SIZE = 0.30        # size multiplier below the trend
-ENTRY_COOLDOWN = 2       # bars between entry batches
+ENTRY_COOLDOWN = 4       # bars between entry batches
 
 # Minimum-activity fallback.
-RELAX_AFTER = 36         # bar after which the fallback may run
+RELAX_AFTER = 42         # bar after which the fallback may run
 RELAX_TRADES = 8         # only while the session has fewer fills than this
 RELAX_Z = -0.6           # looser oversold threshold
 RELAX_DROP = 0.003       # or a one-bar pullback of this size
